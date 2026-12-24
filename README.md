@@ -99,6 +99,6 @@ dotnet build Tests~/BharatOpenWorld.UnityCompileCheck.csproj
 
 In addition to the Unity URP project at the root of this repository, [`NativeAndroid~/`](NativeAndroid~/) contains a **standalone native Java + OpenGL ES 2.0/3.0 Android port** of the Indian village vertical slice (ignored by Unity via the `~` suffix).
 
-- **Prebuilt Signed Debug APK:** Download `BharatOpenWorld_Native.apk` from the [**v0.1.0-native GitHub Release**](https://github.com/Vin9424/bharat-open-world/releases/tag/v0.1.0-native) (~49 KB, `minSdk 24`, `targetSdk 34`, APK Signature Scheme v2 + v3 verified).
+- **Prebuilt Signed Debug APK (Direct Download):** [**Download `BharatOpenWorld_Native.apk`**](https://github.com/Vin9424/bharat-open-world/raw/main/Releases~/BharatOpenWorld_Native.apk) (~49 KB, `minSdk 24`, `targetSdk 34`, APK Signature Scheme v2 + v3 verified). Also see the [**v0.1.0-native Release notes**](https://github.com/Vin9424/bharat-open-world/releases/tag/v0.1.0-native).
 - **Important distinction:** This APK is the standalone OpenGL ES port — **not** the Unity URP build. To build the full Unity URP APK in the cloud without a PC, add `UNITY_LICENSE`, `UNITY_EMAIL`, and `UNITY_PASSWORD` secrets and run the `.github/workflows/build-unity-android.yml` workflow.
 - **Note:** On-device testing on a TECNO Camon 20 Pro has not yet been run by the build environment. If Android asks to allow installing unknown apps when opening the `.apk`, confirm the prompt to install.
